@@ -27,7 +27,7 @@ I'm a Full-Stack Developer specializing in web application development, system m
 |:--|:--|
 | **Languages** | ![PHP](https://img.shields.io/badge/PHP-1B3FA0?style=flat-square&logo=php&logoColor=FFD23F) ![JavaScript](https://img.shields.io/badge/JavaScript-1B3FA0?style=flat-square&logo=javascript&logoColor=FFD23F) ![Rust](https://img.shields.io/badge/Rust-1B3FA0?style=flat-square&logo=rust&logoColor=FFD23F) ![HTML5](https://img.shields.io/badge/HTML5-1B3FA0?style=flat-square&logo=html5&logoColor=FFD23F) ![CSS](https://img.shields.io/badge/CSS-1B3FA0?style=flat-square&logo=css&logoColor=FFD23F) |
 | **Frameworks** | ![Laravel](https://img.shields.io/badge/Laravel-1B3FA0?style=flat-square&logo=laravel&logoColor=FFD23F) ![React](https://img.shields.io/badge/React-1B3FA0?style=flat-square&logo=react&logoColor=FFD23F) ![Node.js](https://img.shields.io/badge/Node.js-1B3FA0?style=flat-square&logo=nodedotjs&logoColor=FFD23F) ![Tailwind](https://img.shields.io/badge/Tailwind-1B3FA0?style=flat-square&logo=tailwindcss&logoColor=FFD23F) ![Bootstrap](https://img.shields.io/badge/Bootstrap-1B3FA0?style=flat-square&logo=bootstrap&logoColor=FFD23F) |
-| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-1B3FA0?style=flat-square&logo=mysql&logoColor=FFD23F) ![XAMPP](https://img.shields.io/badge/XAMPP-1B3FA0?style=flat-square&logo=xampp&logoColor=FFD23F) ![Laragon](https://img.shields.io/badge/Laragon-1B3FA0?style=flat-square&logo=laragon&logoColor=FFD23F) |
+| **Database** | ![MySQL](https://img.shields.io/badge/MySQL-1B3FA0?style=flat-square&logo=mysql&logoColor=FFD23F) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1B3FA0?style=flat-square&logo=postgresql&logoColor=FFD23F) |
 | **DevOps** | ![Docker](https://img.shields.io/badge/Docker-1B3FA0?style=flat-square&logo=docker&logoColor=FFD23F) ![Railway](https://img.shields.io/badge/Railway-1B3FA0?style=flat-square&logo=railway&logoColor=FFD23F) ![Render](https://img.shields.io/badge/Render-1B3FA0?style=flat-square&logo=render&logoColor=FFD23F) ![Cloudflare](https://img.shields.io/badge/Cloudflare-1B3FA0?style=flat-square&logo=cloudflare&logoColor=FFD23F) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-1B3FA0?style=flat-square&logo=git&logoColor=FFD23F) ![Postman](https://img.shields.io/badge/Postman-1B3FA0?style=flat-square&logo=postman&logoColor=FFD23F) ![k6](https://img.shields.io/badge/k6-1B3FA0?style=flat-square&logo=k6&logoColor=FFD23F) ![Brevo](https://img.shields.io/badge/Brevo-1B3FA0?style=flat-square&logo=brevo&logoColor=FFD23F) ![VS Code](https://img.shields.io/badge/VS_Code-1B3FA0?style=flat-square) ![WordPress](https://img.shields.io/badge/WordPress-1B3FA0?style=flat-square&logo=wordpress&logoColor=FFD23F) |
 | **AI assisted** | ![ChatGPT](https://img.shields.io/badge/ChatGPT-1B3FA0?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-1B3FA0?style=flat-square&logo=claude&logoColor=FFD23F) ![Gemini](https://img.shields.io/badge/Gemini-1B3FA0?style=flat-square&logo=googlegemini&logoColor=FFD23F) |
@@ -36,9 +36,10 @@ I'm a Full-Stack Developer specializing in web application development, system m
 
 | Project | What it does | Built with |
 |:--|:--|:--|
-| **[gymnastheniqx](https://github.com/fckies27/gymnastheniqx)** | Gym management system | Laravel 11, Blade, MySQL |
-| **[venue-management](https://github.com/fckies27/venue-management)** | Venue booking and reservation handling | Laravel, Blade, MySQL |
-| **[clearance_system](https://github.com/fckies27/clearance_system)** | Clearance processing with approval workflow | JavaScript, PHP, MySQL |
+| **ACDV** (private) | Volunteer system for the Office of Civil Defense | Laravel 13, Inertia.js 2 |
+| **[clearance_system](https://github.com/fckies27/clearance_system)** | Clearance processing with approval workflow | Laravel 13, Inertia.js 2, React 18, MySQL |
+| **[gymnastheniqx](https://github.com/fckies27/gymnastheniqx)** | Inventory system | Laravel 11, Blade, Livewire 3, MySQL |
+| **[venue-management](https://github.com/fckies27/venue-management)** | Venue booking and reservation handling | Laravel 13, Blade, Tailwind CSS 4, MySQL |
 
 ## Activity
 
