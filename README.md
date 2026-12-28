@@ -2,13 +2,12 @@
 
 ## About Me
 
+**Full-Stack Developer**<br>
+System Design & Architecture | Backend Development | DevOps & Deployment | Application Security
+
 I'm a Full-Stack Developer specializing in web application development, system maintenance, deployment, and application security.
 
-<details>
-<summary><b>Click to see what I do</b></summary>
-<br>
-<img src="./assets/about.svg" width="100%" alt="Develop, maintain, and enhance web applications and backend services. Deploy application updates and manage source code repositories across development, staging, and production environments. Configure application environments and perform staging validation before production deployment. Debug application issues, investigate root causes, and implement patches and system improvements. Develop and integrate RESTful APIs for system interoperability and data exchange. Implement application security enhancements, authentication, authorization, and access control mechanisms. Perform application testing, performance monitoring, and database optimization." />
-</details>
+<img src="./assets/core.svg" width="100%" alt="Core Engineering Areas: Application Architecture, Backend & API Development, Infrastructure & Deployment, Performance & Scalability, Application Security" />
 
 Open to freelance development, technical collaboration, and challenging projects.
 
