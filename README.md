@@ -9,11 +9,11 @@ I'm a Full-Stack Developer specializing in web application development, system m
 
 <img src="./assets/core.svg" width="100%" alt="Core Engineering Areas: Application Architecture, Backend & API Development, Infrastructure & Deployment, Performance & Scalability, Application Security" />
 
-Open to freelance development, technical collaboration, and challenging projects.
+<!-- Open to freelance development, technical collaboration, and challenging projects.
 
 <a href="mailto:fabayjohnvincent@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-E0362C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
 <img src="https://img.shields.io/badge/PHILIPPINES-1B3FA0?style=for-the-badge" alt="Philippines" />
-<img src="https://komarev.com/ghpvc/?username=fckies27&label=VISITORS&color=1B3FA0&style=for-the-badge" alt="Visitors" />
+<img src="https://komarev.com/ghpvc/?username=fckies27&label=VISITORS&color=1B3FA0&style=for-the-badge" alt="Visitors" /> -->
 
 ## Focus
 
