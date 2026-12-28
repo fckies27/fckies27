@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 654" role="img" aria-label="Responsibilities">
+<style>
+.i{animation:in .8s cubic-bezier(.16,1,.3,1) calc(var(--i)*.15s + .3s) both}
+.h{fill:#122C78;opacity:0;animation:on 14s calc(var(--i)*2s + 2s) infinite}
+.k{animation:wide 14s calc(var(--i)*2s + 2s) infinite}
+.t{fill:#fff;animation:lit 14s calc(var(--i)*2s + 2s) infinite}
+.st{animation:spin 6s linear infinite;transform-box:fill-box;transform-origin:center}
+text{font:20px 'Segoe UI',Helvetica,Arial,sans-serif}
+.hd{font:26px Impact,'Arial Narrow',Arial,sans-serif;fill:#fff;letter-spacing:1px}
+@keyframes in{from{opacity:0;transform:translateX(-80px)}}
+@keyframes on{0%,16%,100%{opacity:0}3%,13%{opacity:1}}
+@keyframes wide{0%,16%,100%{width:10px}3%,13%{width:24px}}
+@keyframes lit{0%,16%,100%{fill:#fff;transform:translateX(0)}3%,13%{fill:#FFD23F;transform:translateX(16px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="f"><rect width="840" height="654" rx="10"/></clipPath>
+<g clip-path="url(#f)">
+<rect width="840" height="654" fill="#1B3FA0"/>
+<rect width="840" height="54" fill="#E0362C"/><rect y="54" width="840" height="5" fill="#fff"/>
+<text class="hd" x="40" y="37">WHAT I DO</text>
+<path class="st" fill="#FFD23F" d="M790 11l4.5 10.500 11.400 1-8.600 7.500 2.600 11.100-9.900-5.900-9.900 5.900 2.600-11.100-8.600-7.500 11.400-1z"/>
+<g class="i" style="--i:0"><rect class="h" y="78" width="840" height="54"/><rect class="k" y="78" width="10" height="54" fill="#FFD23F"/><g class="t"><text x="40" y="112">Develop, maintain, and enhance web applications and backend services.</text></g></g>
+<g class="i" style="--i:1"><rect class="h" y="136" width="840" height="80"/><rect class="k" y="136" width="10" height="80" fill="#E0362C"/><g class="t"><text x="40" y="170">Deploy application updates and manage source code repositories across</text><text x="40" y="196">development, staging, and production environments.</text></g></g>
+<g class="i" style="--i:2"><rect class="h" y="220" width="840" height="80"/><rect class="k" y="220" width="10" height="80" fill="#FFD23F"/><g class="t"><text x="40" y="254">Configure application environments and perform staging validation</text><text x="40" y="280">before production deployment.</text></g></g>
+<g class="i" style="--i:3"><rect class="h" y="304" width="840" height="80"/><rect class="k" y="304" width="10" height="80" fill="#E0362C"/><g class="t"><text x="40" y="338">Debug application issues, investigate root causes, and implement</text><text x="40" y="364">patches and system improvements.</text></g></g>
+<g class="i" style="--i:4"><rect class="h" y="388" width="840" height="80"/><rect class="k" y="388" width="10" height="80" fill="#FFD23F"/><g class="t"><text x="40" y="422">Develop and integrate RESTful APIs for system interoperability</text><text x="40" y="448">and data exchange.</text></g></g>
+<g class="i" style="--i:5"><rect class="h" y="472" width="840" height="80"/><rect class="k" y="472" width="10" height="80" fill="#E0362C"/><g class="t"><text x="40" y="506">Implement application security enhancements, authentication,</text><text x="40" y="532">authorization, and access control mechanisms.</text></g></g>
+<g class="i" style="--i:6"><rect class="h" y="556" width="840" height="80"/><rect class="k" y="556" width="10" height="80" fill="#FFD23F"/><g class="t"><text x="40" y="590">Perform application testing, performance monitoring, and</text><text x="40" y="616">database optimization.</text></g></g>
+</g>
+</svg>
