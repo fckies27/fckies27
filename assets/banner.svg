@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 304" role="img" aria-label="Vincent, Full-Stack Developer">
+<style>
+.l{animation:up .8s cubic-bezier(.34,1.56,.64,1) calc(var(--i)*.08s + .2s) both,hop 7s ease-in-out calc(var(--i)*.09s + 4s) infinite}
+.s{fill:#E0362C;transform:translate(7px,7px);animation:sh .4s ease-out 1.4s both}
+.b{animation:bar .9s cubic-bezier(.16,1,.3,1) both}
+.r{animation:in .7s cubic-bezier(.16,1,.3,1) both}
+.m{animation:mq 22s linear infinite}
+text{font-family:Impact,'Arial Narrow',Arial,sans-serif}
+@keyframes up{from{transform:translateY(240px)}}
+@keyframes hop{0%,8%,100%{translate:0 0}4%{translate:0 -12px}}
+@keyframes sh{from{transform:translate(0,0)}}
+@keyframes bar{from{transform:translateX(-840px)}}
+@keyframes in{from{opacity:0;transform:translateX(40px)}}
+@keyframes mq{to{transform:translateX(-1000px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="f"><rect width="840" height="304" rx="10"/></clipPath>
+<clipPath id="t"><rect width="840" height="244"/></clipPath>
+<g clip-path="url(#f)">
+<rect width="840" height="304" fill="#1B3FA0"/>
+<g clip-path="url(#t)">
+<g class="l" style="--i:0"><path class="s" d="M64 202 46 56H74L84 155L94 56H122L104 202Z"/><path fill="#FFD23F" d="M64 202 46 56H74L84 155L94 56H122L104 202Z"/></g>
+<g class="l" style="--i:1"><path class="s" d="M136 202V56H164V202Z"/><path fill="#FFD23F" d="M136 202V56H164V202Z"/></g>
+<g class="l" style="--i:2"><path class="s" d="M183 202V56H213L226 126V56H254V202H226L211 129V202Z"/><path fill="#FFD23F" d="M183 202V56H213L226 126V56H254V202H226L211 129V202Z"/></g>
+<g class="l" style="--i:3"><path class="s" d="M308 203Q292 203 283 193Q273 184 273 166V98Q273 77 282 66Q290 55 309 55Q319 55 327 58Q336 62 340 70Q345 77 345 89V114H316V93Q316 86 314 84Q312 82 309 82Q305 82 303 84Q302 87 302 92V165Q302 171 304 174Q306 176 309 176Q313 176 314 173Q316 170 316 165V139H345V167Q345 186 335 195Q326 203 308 203Z"/><path fill="#FFD23F" d="M308 203Q292 203 283 193Q273 184 273 166V98Q273 77 282 66Q290 55 309 55Q319 55 327 58Q336 62 340 70Q345 77 345 89V114H316V93Q316 86 314 84Q312 82 309 82Q305 82 303 84Q302 87 302 92V165Q302 171 304 174Q306 176 309 176Q313 176 314 173Q316 170 316 165V139H345V167Q345 186 335 195Q326 203 308 203Z"/></g>
+<g class="l" style="--i:4"><path class="s" d="M362 202V56H420V84H392V113H419V140H392V174H422V202Z"/><path fill="#FFD23F" d="M362 202V56H420V84H392V113H419V140H392V174H422V202Z"/></g>
+<g class="l" style="--i:5"><path class="s" d="M439 202V56H469L482 126V56H510V202H482L467 129V202Z"/><path fill="#FFD23F" d="M439 202V56H469L482 126V56H510V202H482L467 129V202Z"/></g>
+<g class="l" style="--i:6"><path class="s" d="M543 202V84H526V56H589V84H572V202Z"/><path fill="#FFD23F" d="M543 202V84H526V56H589V84H572V202Z"/></g>
+</g>
+<g fill="#fff" font-size="27">
+<text class="r" style="animation-delay:1s" x="628" y="72">FULL-STACK</text>
+<text class="r" style="animation-delay:1.1s" x="628" y="102">DEVELOPER</text>
+<g font-size="17" fill="#FFD23F">
+<text class="r" style="animation-delay:1.25s" x="628" y="146">Web Applications</text>
+<text class="r" style="animation-delay:1.35s" x="628" y="169">API Integration</text>
+<text class="r" style="animation-delay:1.45s" x="628" y="192">Deployment</text>
+<text class="r" style="animation-delay:1.55s" x="628" y="215">Security</text>
+</g></g>
+<rect class="b" y="244" width="840" height="6" fill="#fff"/>
+<rect class="b" style="animation-delay:.12s" y="250" width="840" height="54" fill="#E0362C"/>
+<g class="m" fill="#fff" font-size="21" style="animation-delay:.9s"><text x="20" y="285" textLength="1000" lengthAdjust="spacing" xml:space="preserve">LARAVEL  ★  REACT  ★  NODE.JS  ★  TAILWIND  ★  RUST  ★  MYSQL  ★  DOCKER  ★  CLOUDFLARE  ★  </text><text x="1020" y="285" textLength="1000" lengthAdjust="spacing" xml:space="preserve">LARAVEL  ★  REACT  ★  NODE.JS  ★  TAILWIND  ★  RUST  ★  MYSQL  ★  DOCKER  ★  CLOUDFLARE  ★  </text></g>
+</g>
+</svg>
